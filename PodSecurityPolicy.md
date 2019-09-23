@@ -1,5 +1,5 @@
-PodSecurityPolicyはクラスタに対してPodセキュリティを制御するリソース。<br>　
-例えば、SecurityContextなどで設定した項目のデフォルト値の設定や制御を行う事ができる。  
+PodSecurityPolicyはクラスタに対してPodセキュリティを制御するリソース。<br>
+SecurityContextなどで設定した項目のデフォルト値の設定や制御を行う事ができる。  
 
 ## PodSecurityPolicyに設定可能な項目
 
@@ -32,8 +32,8 @@ Podがノードネットワーク名前空間を使用できるかどうかを�
 そうすることで、Podはループバックデバイス、ローカルホストでリッスンしているサービスにアクセスでき、同じノード上の他のPodのネットワークアクティビティをスヌープするために使用できます。
 
 ### hostPID
-Pod に HostPID の利用を許可するかどうか<br>
-PID名前空間の他のプロセスIDが見えるので他のプロセスがプロセスIDにシステムコールをおくる事ができる
+PodがホストプロセスID名前空間を共有できるかどうかを制御する。
+共有するプロセスIDにシステムコールをおくる事ができる。
 
 ### hostPorts
 Pod が hostPort として利用可能なポートのレンジを設定する<br>
@@ -52,18 +52,22 @@ Pod に設定を必須とする drop する Linux Capabilities のリスト
 
 ### runAsUser
 Pod の runAsUser での設定を制限するかどうか。<br>
-MustRunAs, MustRunAsNonRoot, RunAsAny が設定でき、MustRunAs の場合は UID の範囲を指定する。
-
+MustRunAs
+>少なくとも1つUID の範囲を指定する必要があります。最初の範囲の最小値をデフォルトとして使用します。
+<br>MustRunAsNonRoot
+>root以外のUID
+<br>RunAsAny
+>デフォルトはありません
 ### seLinux
 Pod の seLinux での設定を制限するかどうか。<br>
-MustRunAs, , RunAsAny が設定でき、MustRunAs の場合は seLinux のラベルを設定する。
+MustRunAs, RunAsAny が設定でき、MustRunAs の場合は seLinux のラベルを設定する。
 
 ### supplementalGroups
 Pod の SupplementalGroup での設定を制限するかどうか。<br>
 MustRunAs, RunAsAny が設定でき、MustRunAs の場合は GID の範囲を指定する。
 
 ### volumes
-ボリュームとして利用を許可する volume plugins のホワイトリスト
+ボリュームとして利用を許可する volumeplugins のホワイトリスト
 
 ### allowedUnsafeSysctls
 利用を許可するsysctlカーネルパラメータ<br>
