@@ -16,15 +16,21 @@ Pod に設定を許可する Linux Capabilities のリスト。
 デフォルトで追加する Linux Capabilities のリスト
 
 ### defaultAllowPrivilegeEscalation
-ランタイムのデフォルトに加えて、デフォルトでコンテナに追加される機能。<br/>
-Dockerランタイムを使用する場合の機能のデフォルトリストについては、Dockerのドキュメントを参照してください。
+allowPrivilegeEscalationオプションのデフォルトを設定する。
 
 ### fsGroup
 Pod の fsGroup での設定を制限するかどうか。<br>
 MustRunAs, RunAsAny が設定でき、MustRunAs の場合は GID の範囲を指定する。
+###### 表1. fsGroup設定可能な項目
+
+|設定項目|内容|
+|:-----------|:------------|
+| MustRunAs         |少なくとも1つUID の範囲を指定する必要があります。デフォルトを提供せずにFSGroupsを未設定のままにすることができます。<br>すべての範囲に対して検証します。  |
+| RunAsAny          | デフォルトはなし。|
 
 ### hostIPC
-Pod に HostIPC の利用を許可するかどうか
+PodがホストIPC名前空間を共有できるかどうかを制御する。<br>
+共有した場合、共有メモリー、セマフォ、マップドメモリー、パイプ、ソケット通信などでデータ交換が可能になる。
 
 ### hostNetwork
 Pod に HostNetwork の利用を許可するかどうか<br>
@@ -51,13 +57,15 @@ true を設定した場合、readOnlyRootFilesystem が true に設定されて�
 Pod に設定を必須とする drop する Linux Capabilities のリスト
 
 ### runAsUser
-Pod の runAsUser での設定を制限するかどうか。<br>
-MustRunAs
->少なくとも1つUID の範囲を指定する必要があります。最初の範囲の最小値をデフォルトとして使用します。
-<br>MustRunAsNonRoot
->root以外のUID
-<br>RunAsAny
->デフォルトはありません
+Pod の runAsUser での設定を制限するかどうか。  
+###### 表2. runAsUser設定可能な項目
+
+|設定項目|内容|
+|:-----------|:------------|
+| MustRunAs         |少なくとも1つUID の範囲を指定する必要があります。最初の範囲の最小値をデフォルトとして使用。<br>すべての範囲に対して検証します。  |
+| MustRunAsNonRoot  | root以外のUIDが指定可能。|
+| RunAsAny          | デフォルトはなし。|
+
 ### seLinux
 Pod の seLinux での設定を制限するかどうか。<br>
 MustRunAs, RunAsAny が設定でき、MustRunAs の場合は seLinux のラベルを設定する。
