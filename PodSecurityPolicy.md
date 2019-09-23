@@ -1,5 +1,6 @@
-PodSecurityPolicyはKubernetesクラスタに対してセキュリティポリシーによる制御を行機能です。　　
-* 例えば、SecurityContextなどで設定した項目のデフォルト値の設定や制御を行う事ができる。  
+PodSecurityPolicyはクラスタに対してPodセキュリティを制御するリソース。<br>　
+例えば、SecurityContextなどで設定した項目のデフォルト値の設定や制御を行う事ができる。  
+
 ## PodSecurityPolicyに設定可能な項目
 
 ### allowPrivilegeEscalation
