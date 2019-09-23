@@ -14,13 +14,6 @@ Capabilityの追加や削除を指定できる。<br>
 コンテナを特権モードで動作させるかを指定する。<br>
 特権モードのコンテナのプロセスは基本的にホスト上のrootと同等の権限を持つ。
 
-## procMount
-コンテナのprocマウントのタイプを指定する。<br>
-デフォルトはDefaultProcMountが使用される。<br>
-指定できるのは現状は以下の2つだ。
-<br>Default : DefaultProcMountは/procをマスクし、ReadOnlyにする。
-<br>Unmasked : UnmaskedProcMountは/procのマスク処理をバイパスする。
-
 ## readOnlyRootFilesystem
 コンテナのルートファイルシステムを読み込み専用にするかを指定する。
 
