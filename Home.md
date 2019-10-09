@@ -1,7 +1,10 @@
 Welcome to the star wiki!
 ![neko](https://user-images.githubusercontent.com/53036401/66455389-99105a80-eaa5-11e9-8f18-4f311f950e71.jpg)
 
-![画像の説明](https://github.com/Kaoru-Hoshi/star/images/neko.jpg)
+![画像の説明](https://github.com/Kaoru-Hoshi/star/icon6.png)
+
+<img alt="タイトル" src="https://github.com/Kaoru-Hoshi/star/icon6.png" />
+
 ## PodSecurityPolicy
 #### Kubernetesクラスタに対してセキュリティポリシーによる制御を行機能です。
 例えば、SecurityContextなどで設定した項目のデフォルト値の設定や制御を行う事ができる。  
