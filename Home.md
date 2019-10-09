@@ -1,5 +1,6 @@
 Welcome to the star wiki!
 ![画像の説明](https://github.com/Kaoru-Hoshi/star/icon6.png)
+![sss](https://github.com/Kaoru-Hoshi/star/icon6.png)
 ## PodSecurityPolicy
 #### Kubernetesクラスタに対してセキュリティポリシーによる制御を行機能です。
 例えば、SecurityContextなどで設定した項目のデフォルト値の設定や制御を行う事ができる。  
