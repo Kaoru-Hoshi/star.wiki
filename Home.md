@@ -1,5 +1,5 @@
 Welcome to the star wiki!
-![画像の説明](wiki/images/neko.jpeg)
+![画像の説明](star/images/neko.jpeg)
 ## PodSecurityPolicy
 #### Kubernetesクラスタに対してセキュリティポリシーによる制御を行機能です。
 例えば、SecurityContextなどで設定した項目のデフォルト値の設定や制御を行う事ができる。  
