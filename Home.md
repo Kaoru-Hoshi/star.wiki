@@ -1,4 +1,6 @@
 Welcome to the star wiki!
+![neko](https://user-images.githubusercontent.com/53036401/66455389-99105a80-eaa5-11e9-8f18-4f311f950e71.jpg)
+
 ![画像の説明](https://github.com/Kaoru-Hoshi/star/icon6.png)
 ![sss](https://github.com/Kaoru-Hoshi/star/icon6.png)
 ## PodSecurityPolicy
